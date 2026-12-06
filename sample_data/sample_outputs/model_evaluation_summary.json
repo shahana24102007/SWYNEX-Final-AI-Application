@@ -1,0 +1,142 @@
+{
+  "model_name": "all-MiniLM-L6-v2",
+  "total_dataset_size": 33,
+  "validation_size": 9,
+  "test_size": 24,
+  "thresholds": {
+    "low_to_medium_threshold": 19.0,
+    "medium_to_high_threshold": 57.0,
+    "validation_macro_f1": 0.8857,
+    "validation_class_means": {
+      "HIGH MATCH": 69.37,
+      "MEDIUM MATCH": 45.67,
+      "LOW MATCH": 5.33
+    },
+    "calibration_method": "Validation-only grid search maximizing Macro F1 across 9 validation pairs with class-mean midpoint tie-breaking (priors: 25.5% / 57.5%)."
+  },
+  "metrics": {
+    "accuracy": 0.625,
+    "macro_precision": 0.8125,
+    "macro_recall": 0.6389,
+    "macro_f1": 0.6029,
+    "weighted_precision": 0.8359,
+    "weighted_recall": 0.625,
+    "weighted_f1": 0.6109
+  },
+  "labels": [
+    "HIGH MATCH",
+    "MEDIUM MATCH",
+    "LOW MATCH"
+  ],
+  "confusion_matrix": [
+    [
+      6,
+      3,
+      0
+    ],
+    [
+      0,
+      7,
+      0
+    ],
+    [
+      0,
+      6,
+      2
+    ]
+  ],
+  "per_class_metrics": {
+    "HIGH MATCH": {
+      "precision": 1.0,
+      "recall": 0.6667,
+      "f1": 0.8,
+      "support": 9
+    },
+    "MEDIUM MATCH": {
+      "precision": 0.4375,
+      "recall": 1.0,
+      "f1": 0.6087,
+      "support": 7
+    },
+    "LOW MATCH": {
+      "precision": 1.0,
+      "recall": 0.25,
+      "f1": 0.4,
+      "support": 8
+    }
+  },
+  "confirmed_failures": [
+    {
+      "test_case_id": "EVAL-06",
+      "category": "Similar Skills / Synonyms",
+      "failure_type": "Synonym & Conceptual Phrasing Gap",
+      "expected": "HIGH MATCH",
+      "predicted": "MEDIUM MATCH",
+      "similarity_score": 51.5
+    },
+    {
+      "test_case_id": "EVAL-07",
+      "category": "Relevant Experience / Fewer Exact Keywords",
+      "failure_type": "Under-Scored Relevant Project Experience",
+      "expected": "HIGH MATCH",
+      "predicted": "MEDIUM MATCH",
+      "similarity_score": 56.0
+    },
+    {
+      "test_case_id": "EVAL-16",
+      "category": "High Keyword Overlap / Low Relevance",
+      "failure_type": "Keyword Overlap Without Experience",
+      "expected": "LOW MATCH",
+      "predicted": "MEDIUM MATCH",
+      "similarity_score": 33.8
+    },
+    {
+      "test_case_id": "EVAL-17",
+      "category": "High Keyword Overlap / Low Relevance",
+      "failure_type": "Shared Vocabulary Across Different Role",
+      "expected": "LOW MATCH",
+      "predicted": "MEDIUM MATCH",
+      "similarity_score": 48.5
+    },
+    {
+      "test_case_id": "EVAL-18",
+      "category": "Cross-Domain Application",
+      "failure_type": "Shared Vocabulary Across Different Role",
+      "expected": "LOW MATCH",
+      "predicted": "MEDIUM MATCH",
+      "similarity_score": 38.3
+    },
+    {
+      "test_case_id": "EVAL-19",
+      "category": "Missing Information / Short Resume",
+      "failure_type": "Over-Prediction (False Positive Relevance)",
+      "expected": "LOW MATCH",
+      "predicted": "MEDIUM MATCH",
+      "similarity_score": 29.9
+    },
+    {
+      "test_case_id": "EVAL-21",
+      "category": "Cross-Domain Application",
+      "failure_type": "Over-Prediction (False Positive Relevance)",
+      "expected": "LOW MATCH",
+      "predicted": "MEDIUM MATCH",
+      "similarity_score": 28.6
+    },
+    {
+      "test_case_id": "EVAL-22",
+      "category": "Unrelated Role",
+      "failure_type": "Over-Prediction (False Positive Relevance)",
+      "expected": "LOW MATCH",
+      "predicted": "MEDIUM MATCH",
+      "similarity_score": 27.5
+    },
+    {
+      "test_case_id": "EVAL-24",
+      "category": "Relevant Experience / Fewer Exact Keywords",
+      "failure_type": "Under-Scored Relevant Project Experience",
+      "expected": "HIGH MATCH",
+      "predicted": "MEDIUM MATCH",
+      "similarity_score": 30.7
+    }
+  ]
+}

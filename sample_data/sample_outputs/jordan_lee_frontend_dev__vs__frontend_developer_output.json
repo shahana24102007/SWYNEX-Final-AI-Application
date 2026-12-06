@@ -1,0 +1,119 @@
+{
+  "demo_case": "Jordan Lee vs Frontend Developer (Strong Match)",
+  "is_demonstration_data": true,
+  "resume_file": "jordan_lee_frontend_dev.pdf",
+  "jd_file": "frontend_developer.txt",
+  "target_job_title": "Frontend Developer",
+  "ats_compatibility": {
+    "ats_score": 95.6,
+    "compatibility_level": "Strong ATS Readiness",
+    "present_sections": [
+      "Candidate Name",
+      "Email Address",
+      "Phone Number",
+      "Professional Summary",
+      "Education",
+      "Work Experience",
+      "Projects",
+      "Technical Skills",
+      "Soft Skills",
+      "Certifications"
+    ],
+    "missing_sections": [],
+    "keyword_coverage_pct": 70.4
+  },
+  "candidate_info": {
+    "name": "Jordan Lee",
+    "email": "jordan.lee.demo@example.com",
+    "phone": "(415) 890-3341",
+    "education": [
+      "B.S. in Human-Computer Interaction, University of Washington (2019 - 2023)"
+    ],
+    "experience_count": 10,
+    "projects_count": 6,
+    "certifications": [
+      "Meta Front-End Developer Certificate (2023)"
+    ],
+    "technical_skills": [
+      "JavaScript",
+      "TypeScript",
+      "HTML",
+      "CSS",
+      "React",
+      "Tailwind CSS",
+      "Redux",
+      "REST API",
+      "Git",
+      "GitHub",
+      "Unit Testing",
+      "Jest",
+      "Plotly",
+      "Figma",
+      "Webpack",
+      "Agile",
+      "Scrum"
+    ],
+    "soft_skills": [
+      "Communication",
+      "Collaboration",
+      "Attention to Detail"
+    ]
+  },
+  "semantic_match": {
+    "model_name": "all-MiniLM-L6-v2",
+    "similarity_score_pct": 74.7,
+    "raw_cosine_similarity": 0.747,
+    "alignment_label": "Strong Semantic Alignment",
+    "section_similarities_pct": {
+      "Summary": 61.0,
+      "Skills": 65.3,
+      "Experience": 69.4,
+      "Projects": 48.8,
+      "Education": 30.5
+    }
+  },
+  "skill_gap": {
+    "coverage_percentage": 69.2,
+    "required_coverage_percentage": 73.9,
+    "preferred_coverage_percentage": 33.3,
+    "matched_required_skills": [
+      "JavaScript",
+      "TypeScript",
+      "HTML",
+      "CSS",
+      "React",
+      "Tailwind CSS",
+      "Redux",
+      "REST API",
+      "Git",
+      "Unit Testing",
+      "Jest",
+      "Figma",
+      "Webpack",
+      "Agile",
+      "Communication",
+      "Collaboration",
+      "Attention to Detail"
+    ],
+    "missing_required_skills": [
+      "Next.js",
+      "GraphQL",
+      "CI/CD",
+      "Cypress",
+      "Playwright",
+      "Vite"
+    ],
+    "matched_preferred_skills": [
+      "Plotly"
+    ],
+    "missing_preferred_skills": [
+      "Node.js",
+      "Data Visualization"
+    ],
+    "additional_skills": [
+      "GitHub",
+      "Scrum"
+    ]
+  },
+  "generated_report_pdf": "jordan_lee_frontend_dev__vs__frontend_developer_report.pdf"
+}

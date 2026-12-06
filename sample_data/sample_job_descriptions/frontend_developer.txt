@@ -1,0 +1,22 @@
+Frontend Developer
+
+About the Role:
+We are hiring a Frontend Developer to craft responsive, accessible, and high-performance web interfaces for our data-driven SaaS applications.
+
+Responsibilities:
+- Build modular, reusable UI components using React, TypeScript, and Next.js.
+- Implement responsive layouts and design systems with HTML5, CSS3, and Tailwind CSS.
+- Integrate frontend applications with backend REST APIs and GraphQL endpoints.
+- Write reliable component and end-to-end tests using Jest and Playwright.
+- Optimize bundle performance with Vite or Webpack and collaborate closely with UX designers using Figma.
+
+Required Skills & Qualifications:
+- Strong proficiency in JavaScript, TypeScript, React, HTML, and CSS.
+- Experience with Next.js, Redux, and Tailwind CSS.
+- Familiarity with REST API integration, Git, and CI/CD workflows.
+- Experience with automated testing using Jest or Cypress.
+- Strong attention to detail, communication, and collaboration skills in Agile teams.
+
+Preferred Qualifications:
+- Experience with data visualization libraries such as Plotly or D3.
+- Familiarity with Node.js and accessibility (WCAG) standards.

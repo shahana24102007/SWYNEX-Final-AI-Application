@@ -1,0 +1,22 @@
+Python Developer
+
+About the Role:
+We are seeking a Python Developer to design, build, and maintain scalable backend services, data processing pipelines, and REST APIs for our analytics platform.
+
+Responsibilities:
+- Develop and maintain modular backend services using Python, FastAPI, or Django.
+- Design and optimize relational database schemas and queries in PostgreSQL.
+- Build automated unit and integration test suites using Pytest and CI/CD pipelines.
+- Containerize applications with Docker and deploy services on AWS.
+- Collaborate with frontend engineers and product stakeholders in an Agile environment.
+
+Required Skills & Qualifications:
+- Strong proficiency in Python (3.10+), SQL, and REST API design.
+- Experience with FastAPI, Flask, or Django web frameworks.
+- Hands-on experience with PostgreSQL, Redis, and SQLAlchemy.
+- Familiarity with Docker, Git, GitHub Actions, and Linux environments.
+- Strong problem solving, communication, and code review skills.
+
+Preferred Qualifications:
+- Experience with Pandas, Pydantic, or asynchronous API development.
+- Exposure to Kubernetes or cloud-native monitoring tools.

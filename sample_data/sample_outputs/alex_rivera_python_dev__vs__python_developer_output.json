@@ -1,0 +1,120 @@
+{
+  "demo_case": "Alex Rivera vs Python Developer (Strong Match)",
+  "is_demonstration_data": true,
+  "resume_file": "alex_rivera_python_dev.pdf",
+  "jd_file": "python_developer.txt",
+  "target_job_title": "Python Developer",
+  "ats_compatibility": {
+    "ats_score": 95.2,
+    "compatibility_level": "Strong ATS Readiness",
+    "present_sections": [
+      "Candidate Name",
+      "Email Address",
+      "Phone Number",
+      "Professional Summary",
+      "Education",
+      "Work Experience",
+      "Projects",
+      "Technical Skills",
+      "Soft Skills",
+      "Certifications"
+    ],
+    "missing_sections": [],
+    "keyword_coverage_pct": 68.0
+  },
+  "candidate_info": {
+    "name": "Alex Rivera",
+    "email": "alex.rivera.demo@example.com",
+    "phone": "+1 (555) 234-8910",
+    "education": [
+      "B.S. in Computer Science, University of Texas at Austin (2019 - 2023)"
+    ],
+    "experience_count": 12,
+    "projects_count": 7,
+    "certifications": [
+      "AWS Certified Cloud Practitioner (2024)"
+    ],
+    "technical_skills": [
+      "Python",
+      "SQL",
+      "Flask",
+      "FastAPI",
+      "REST API",
+      "SQLAlchemy",
+      "Pydantic",
+      "Pandas",
+      "PostgreSQL",
+      "SQLite",
+      "ETL",
+      "AWS",
+      "Docker",
+      "Microservices",
+      "Git",
+      "GitHub",
+      "Pytest",
+      "Agile"
+    ],
+    "soft_skills": [
+      "Communication",
+      "Problem Solving",
+      "Teamwork"
+    ]
+  },
+  "semantic_match": {
+    "model_name": "all-MiniLM-L6-v2",
+    "similarity_score_pct": 80.1,
+    "raw_cosine_similarity": 0.8013,
+    "alignment_label": "Strong Semantic Alignment",
+    "section_similarities_pct": {
+      "Summary": 73.8,
+      "Skills": 71.6,
+      "Experience": 80.6,
+      "Projects": 56.6,
+      "Education": 31.6
+    }
+  },
+  "skill_gap": {
+    "coverage_percentage": 70.8,
+    "required_coverage_percentage": 71.4,
+    "preferred_coverage_percentage": 66.7,
+    "matched_required_skills": [
+      "Python",
+      "SQL",
+      "Flask",
+      "FastAPI",
+      "REST API",
+      "SQLAlchemy",
+      "PostgreSQL",
+      "AWS",
+      "Docker",
+      "Git",
+      "GitHub",
+      "Pytest",
+      "Agile",
+      "Communication",
+      "Problem Solving"
+    ],
+    "missing_required_skills": [
+      "Django",
+      "Redis",
+      "CI/CD",
+      "GitHub Actions",
+      "Linux",
+      "Stakeholder Management"
+    ],
+    "matched_preferred_skills": [
+      "Pydantic",
+      "Pandas"
+    ],
+    "missing_preferred_skills": [
+      "Kubernetes"
+    ],
+    "additional_skills": [
+      "SQLite",
+      "ETL",
+      "Microservices",
+      "Teamwork"
+    ]
+  },
+  "generated_report_pdf": "alex_rivera_python_dev__vs__python_developer_report.pdf"
+}

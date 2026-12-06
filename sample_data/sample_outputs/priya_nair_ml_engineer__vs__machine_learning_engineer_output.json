@@ -1,0 +1,138 @@
+{
+  "demo_case": "Priya Nair vs Machine Learning Engineer (Partial/Moderate Match)",
+  "is_demonstration_data": true,
+  "resume_file": "priya_nair_ml_engineer.pdf",
+  "jd_file": "machine_learning_engineer.txt",
+  "target_job_title": "Machine Learning Engineer",
+  "ats_compatibility": {
+    "ats_score": 94.3,
+    "compatibility_level": "Strong ATS Readiness",
+    "present_sections": [
+      "Candidate Name",
+      "Email Address",
+      "Phone Number",
+      "Professional Summary",
+      "Education",
+      "Work Experience",
+      "Projects",
+      "Technical Skills",
+      "Soft Skills",
+      "Certifications"
+    ],
+    "missing_sections": [],
+    "keyword_coverage_pct": 61.8
+  },
+  "candidate_info": {
+    "name": "Priya Nair",
+    "email": "priya.nair.demo@example.com",
+    "phone": "+91 98765 43210",
+    "education": [
+      "B.Tech in Artificial Intelligence & Data Science, Anna University (2020 - 2024)"
+    ],
+    "experience_count": 9,
+    "projects_count": 7,
+    "certifications": [
+      "DeepLearning.AI Machine Learning Specialization (2023)"
+    ],
+    "technical_skills": [
+      "Python",
+      "SQL",
+      "FastAPI",
+      "Streamlit",
+      "Machine Learning",
+      "Deep Learning",
+      "Natural Language Processing",
+      "Scikit-learn",
+      "PyTorch",
+      "Transformers",
+      "Sentence Transformers",
+      "Pandas",
+      "NumPy",
+      "XGBoost",
+      "TF-IDF",
+      "Feature Engineering",
+      "Model Evaluation",
+      "Data Analysis",
+      "PostgreSQL",
+      "Docker",
+      "Git",
+      "Plotly",
+      "PyMuPDF"
+    ],
+    "soft_skills": [
+      "Communication",
+      "Teamwork",
+      "Analytical Thinking",
+      "Stakeholder Management"
+    ]
+  },
+  "semantic_match": {
+    "model_name": "all-MiniLM-L6-v2",
+    "similarity_score_pct": 66.6,
+    "raw_cosine_similarity": 0.6656,
+    "alignment_label": "Moderate Semantic Alignment",
+    "section_similarities_pct": {
+      "Summary": 66.7,
+      "Skills": 61.4,
+      "Experience": 47.4,
+      "Projects": 45.6,
+      "Education": 34.8
+    }
+  },
+  "skill_gap": {
+    "coverage_percentage": 60.6,
+    "required_coverage_percentage": 67.9,
+    "preferred_coverage_percentage": 20.0,
+    "matched_required_skills": [
+      "Python",
+      "SQL",
+      "FastAPI",
+      "Machine Learning",
+      "Deep Learning",
+      "Natural Language Processing",
+      "Scikit-learn",
+      "PyTorch",
+      "Transformers",
+      "Sentence Transformers",
+      "Pandas",
+      "NumPy",
+      "Feature Engineering",
+      "Model Evaluation",
+      "Data Analysis",
+      "Docker",
+      "Communication",
+      "Teamwork",
+      "Analytical Thinking"
+    ],
+    "missing_required_skills": [
+      "Flask",
+      "REST API",
+      "Hugging Face",
+      "Statistics",
+      "Vector Databases",
+      "FAISS",
+      "AWS",
+      "Google Cloud Platform",
+      "MLflow"
+    ],
+    "matched_preferred_skills": [
+      "Streamlit"
+    ],
+    "missing_preferred_skills": [
+      "LLMs",
+      "RAG",
+      "CI/CD",
+      "Pytest"
+    ],
+    "additional_skills": [
+      "XGBoost",
+      "TF-IDF",
+      "PostgreSQL",
+      "Git",
+      "Plotly",
+      "PyMuPDF",
+      "Stakeholder Management"
+    ]
+  },
+  "generated_report_pdf": "priya_nair_ml_engineer__vs__machine_learning_engineer_report.pdf"
+}

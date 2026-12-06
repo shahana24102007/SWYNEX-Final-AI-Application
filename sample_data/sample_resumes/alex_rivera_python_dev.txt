@@ -1,0 +1,39 @@
+[DEMONSTRATION DATA - FICTIONAL CANDIDATE]
+
+Alex Rivera
+alex.rivera.demo@example.com | +1 (555) 234-8910 | Austin, TX
+
+Summary
+Backend Python Developer with 2+ years of experience building REST APIs, relational data pipelines, and automated test suites for web analytics products.
+
+Education
+B.S. in Computer Science, University of Texas at Austin (2019 - 2023)
+
+Work Experience
+Junior Python Developer | CloudMetrics Systems | Jun 2023 - Present
+- Built and maintained 12+ REST API endpoints using Python, FastAPI, and Pydantic serving 40,000+ daily analytics requests.
+- Designed PostgreSQL schemas and optimized SQLAlchemy queries, reducing reporting endpoint latency by 32%.
+- Containerized backend microservices with Docker and deployed staging workloads to AWS EC2.
+- Wrote automated unit and integration tests using Pytest, increasing code coverage from 58% to 87%.
+- Collaborated with frontend engineers in Agile sprints, demonstrating strong problem solving and communication skills.
+
+Software Engineering Intern | DataBridge Labs | May 2022 - Aug 2022
+- Developed Flask ETL scripts using Pandas and SQL to clean 250,000+ monthly transaction records.
+- Managed source code workflows using Git and GitHub pull request reviews.
+
+Projects
+LogPulse API Monitor
+- Engineered an asynchronous Python and FastAPI service that ingests server logs into PostgreSQL and flags latency anomalies.
+- Packaged the application with Docker and added 35+ Pytest cases for endpoint validation.
+
+TaskFlow CLI & Web Tracker
+- Implemented a lightweight task management backend in Flask and SQLite with clean REST API documentation.
+
+Technical Skills
+Python, SQL, FastAPI, Flask, PostgreSQL, SQLite, SQLAlchemy, Pydantic, Pandas, Docker, AWS, Git, GitHub, Pytest, REST API, Agile
+
+Soft Skills
+Problem Solving, Communication, Teamwork
+
+Certifications
+AWS Certified Cloud Practitioner (2024)

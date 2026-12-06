@@ -1,0 +1,37 @@
+[DEMONSTRATION DATA - FICTIONAL CANDIDATE]
+
+Priya Nair
+priya.nair.demo@example.com | +91 98765 43210 | Bengaluru, India
+
+Summary
+Machine Learning Engineer focused on Natural Language Processing, text classification, and interactive ML prototyping using Python, Scikit-learn, and PyTorch.
+
+Education
+B.Tech in Artificial Intelligence & Data Science, Anna University (2020 - 2024)
+
+Work Experience
+Machine Learning Intern | FinSight Analytics | Jan 2024 - Jul 2024
+- Built a cost-sensitive NLP complaint classification pipeline using Python, TF-IDF, and Scikit-learn across 11 financial categories, improving minority-class Macro F1-score from 69.3% to 73.5%.
+- Performed exploratory data analysis and feature engineering on 500,000+ text records with Pandas and NumPy.
+- Deployed an interactive model evaluation dashboard in Streamlit for internal stakeholders.
+
+Data Science Trainee | InsightGrid | Jun 2023 - Aug 2023
+- Trained PyTorch neural text classifiers and evaluated precision, recall, and ROC-AUC metrics.
+- Queried structured customer datasets using SQL and PostgreSQL.
+
+Projects
+Intelligent Resume Screening Prototype
+- Implemented PDF text extraction with PyMuPDF and semantic matching using Sentence Transformers (all-MiniLM-L6-v2) and Scikit-learn cosine similarity.
+- Built a FastAPI inference endpoint containerized via Docker for local deployment.
+
+Customer Churn Predictor
+- Developed an XGBoost and Scikit-learn classification model with automated feature pipelines and Plotly diagnostics, achieving 89.2% validation accuracy.
+
+Technical Skills
+Python, SQL, Machine Learning, Deep Learning, Natural Language Processing, Scikit-learn, PyTorch, Pandas, NumPy, XGBoost, TF-IDF, Sentence Transformers, Feature Engineering, Model Evaluation, Data Analysis, FastAPI, Streamlit, PostgreSQL, Docker, Git, Plotly
+
+Soft Skills
+Analytical Thinking, Communication, Teamwork
+
+Certifications
+DeepLearning.AI Machine Learning Specialization (2023)

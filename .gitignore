@@ -1,0 +1,51 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Streamlit secrets & config
+.streamlit/secrets.toml
+
+# Environment variables and credentials
+.env
+.env.*
+*.pem
+*.key
+
+# Temporary uploads, user resumes & generated reports
+temp/
+tmp/
+uploads/
+output_reports/
+*.tmp
+
+# Model caches (do not commit large pretrained weights)
+models/
+.cache/
+huggingface/
+*.bin
+*.safetensors
+*.pt
+*.onnx
+
+# Testing & coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

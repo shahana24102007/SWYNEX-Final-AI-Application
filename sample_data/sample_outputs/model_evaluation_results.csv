@@ -1,0 +1,25 @@
+Test Case ID,Split,Category,Expected Label,Predicted Label,Correct,Similarity Score (%),Raw Cosine Similarity,Skill Coverage (%),Synthetic Example,Expected Reason
+EVAL-01,test,Strong Match,HIGH MATCH,HIGH MATCH,Yes,73.9,0.7391,100.0,Yes,"Comprehensive match across Python backend services, databases, testing, CI/CD, and AWS cloud."
+EVAL-02,test,Strong Match,HIGH MATCH,HIGH MATCH,Yes,73.3,0.7327,100.0,Yes,"Direct overlap in NLP, semantic embeddings, vector indexing, model serving, and experiment tracking."
+EVAL-03,test,Strong Match,HIGH MATCH,HIGH MATCH,Yes,67.2,0.6721,92.9,Yes,"Strong alignment across modern React/TypeScript frontend stack, styling, API integration, and automated UI testing."
+EVAL-04,test,Strong Match,HIGH MATCH,HIGH MATCH,Yes,74.7,0.7467,100.0,Yes,"Direct fit across container orchestration, IaC, cloud operations, Linux, and CI/CD automation."
+EVAL-05,test,Strong Match,HIGH MATCH,HIGH MATCH,Yes,63.3,0.6329,75.0,Yes,"Strong match across RAG, embeddings, vector search, Transformers, FastAPI, Streamlit, and Docker."
+EVAL-06,test,Similar Skills / Synonyms,HIGH MATCH,MEDIUM MATCH,No,51.5,0.5152,33.3,Yes,"Candidate possesses the exact underlying capabilities (Docker, Kubernetes, CI/CD, AWS, REST APIs) expressed via non-brand architectural synonyms."
+EVAL-07,test,Relevant Experience / Fewer Exact Keywords,HIGH MATCH,MEDIUM MATCH,No,56.0,0.5602,12.5,Yes,Strong hands-on NLP and semantic retrieval project experience described conceptually with fewer exact library brand names.
+EVAL-08,test,Short Relevant Resume,HIGH MATCH,HIGH MATCH,Yes,57.2,0.5718,72.7,Yes,"Concise resume hits every core technical requirement, though short length and absence of soft-skill prose may dilute cosine similarity against a verbose JD."
+EVAL-09,test,Partial Match,MEDIUM MATCH,MEDIUM MATCH,Yes,32.1,0.3207,20.0,Yes,"Has web markup, styling, and JavaScript basics, but lacks React, TypeScript, Next.js, state management, and automated testing."
+EVAL-10,test,Partial Match,MEDIUM MATCH,MEDIUM MATCH,Yes,19.4,0.1942,0.0,Yes,"Strong tabular ML and statistical background, but lacks deep learning NLP frameworks and production API/cloud deployment."
+EVAL-11,test,Partial Match,MEDIUM MATCH,MEDIUM MATCH,Yes,28.5,0.2851,0.0,Yes,"Strong backend microservice architecture and DB experience, but missing Python language and FastAPI/Django/Pytest stack."
+EVAL-12,test,Partial Match,MEDIUM MATCH,MEDIUM MATCH,Yes,46.3,0.4625,12.5,Yes,"Shares SQL and ETL data engineering concepts, but lacks Python, Spark, Airflow, ML modeling, and cloud experience."
+EVAL-13,test,Partial Match,MEDIUM MATCH,MEDIUM MATCH,Yes,39.7,0.3972,20.0,Yes,"Uses Python and CI/CD automation in QA, but lacks backend API design, relational database engineering, and cloud deployment."
+EVAL-14,test,Similar Skills / Synonyms,MEDIUM MATCH,MEDIUM MATCH,Yes,53.3,0.5329,0.0,Yes,"Conceptual frontend overlap expressed in generic terms (typed ECMAScript, utility-first stylesheets) without confirmed React/Next.js stack."
+EVAL-15,test,Partial Match,MEDIUM MATCH,MEDIUM MATCH,Yes,27.7,0.2767,25.0,Yes,"Strong Linux systems and C++ engineering rigor, though embedded firmware differs from cloud/container backend services."
+EVAL-16,test,High Keyword Overlap / Low Relevance,LOW MATCH,MEDIUM MATCH,No,33.8,0.3378,87.5,Yes,Contains dense JD keywords only in webinar/interests text while actual work experience is non-technical office administration.
+EVAL-17,test,High Keyword Overlap / Low Relevance,LOW MATCH,MEDIUM MATCH,No,48.5,0.4850,88.9,Yes,"Technical recruiter shares extensive ML vocabulary from hiring requisitions, but has zero hands-on ML engineering or coding experience."
+EVAL-18,test,Cross-Domain Application,LOW MATCH,MEDIUM MATCH,No,38.3,0.3831,37.5,Yes,Product management over engineering teams is a non-coding role despite sharing product domain and stack terminology.
+EVAL-19,test,Missing Information / Short Resume,LOW MATCH,MEDIUM MATCH,No,29.9,0.2993,11.1,Yes,"Minimal stub lacks experience, projects, education, and senior backend frameworks required by the JD."
+EVAL-20,test,Missing Information / Short Resume,LOW MATCH,LOW MATCH,Yes,16.5,0.1647,0.0,Yes,"Generic soft-skill statement contains no technical skills, projects, or frontend qualifications."
+EVAL-21,test,Cross-Domain Application,LOW MATCH,MEDIUM MATCH,No,28.6,0.2864,0.0,Yes,Native Android Kotlin development does not satisfy React/TypeScript web frontend stack requirements.
+EVAL-22,test,Unrelated Role,LOW MATCH,MEDIUM MATCH,No,27.5,0.2753,0.0,Yes,Digital marketing and SEO campaign management is unrelated to machine learning engineering.
+EVAL-23,test,Unrelated Role,LOW MATCH,LOW MATCH,Yes,7.2,0.0724,0.0,Yes,Desktop IT support and Active Directory ticketing are unrelated to web frontend software development.
+EVAL-24,test,Relevant Experience / Fewer Exact Keywords,HIGH MATCH,MEDIUM MATCH,No,30.7,0.3070,0.0,Yes,Directly describes building the exact target system capabilities without naming the specific Python libraries.

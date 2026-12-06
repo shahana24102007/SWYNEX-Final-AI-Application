@@ -1,0 +1,129 @@
+{
+  "demo_case": "Jordan Lee vs Python Developer (Poor / Cross-Role Match)",
+  "is_demonstration_data": true,
+  "resume_file": "jordan_lee_frontend_dev.pdf",
+  "jd_file": "python_developer.txt",
+  "target_job_title": "Python Developer",
+  "ats_compatibility": {
+    "ats_score": 88.6,
+    "compatibility_level": "Strong ATS Readiness",
+    "present_sections": [
+      "Candidate Name",
+      "Email Address",
+      "Phone Number",
+      "Professional Summary",
+      "Education",
+      "Work Experience",
+      "Projects",
+      "Technical Skills",
+      "Soft Skills",
+      "Certifications"
+    ],
+    "missing_sections": [],
+    "keyword_coverage_pct": 24.0
+  },
+  "candidate_info": {
+    "name": "Jordan Lee",
+    "email": "jordan.lee.demo@example.com",
+    "phone": "(415) 890-3341",
+    "education": [
+      "B.S. in Human-Computer Interaction, University of Washington (2019 - 2023)"
+    ],
+    "experience_count": 10,
+    "projects_count": 6,
+    "certifications": [
+      "Meta Front-End Developer Certificate (2023)"
+    ],
+    "technical_skills": [
+      "JavaScript",
+      "TypeScript",
+      "HTML",
+      "CSS",
+      "React",
+      "Tailwind CSS",
+      "Redux",
+      "REST API",
+      "Git",
+      "GitHub",
+      "Unit Testing",
+      "Jest",
+      "Plotly",
+      "Figma",
+      "Webpack",
+      "Agile",
+      "Scrum"
+    ],
+    "soft_skills": [
+      "Communication",
+      "Collaboration",
+      "Attention to Detail"
+    ]
+  },
+  "semantic_match": {
+    "model_name": "all-MiniLM-L6-v2",
+    "similarity_score_pct": 49.8,
+    "raw_cosine_similarity": 0.4976,
+    "alignment_label": "Partial Semantic Alignment",
+    "section_similarities_pct": {
+      "Summary": 41.0,
+      "Skills": 39.1,
+      "Experience": 47.4,
+      "Projects": 28.2,
+      "Education": 14.8
+    }
+  },
+  "skill_gap": {
+    "coverage_percentage": 20.8,
+    "required_coverage_percentage": 23.8,
+    "preferred_coverage_percentage": 0.0,
+    "matched_required_skills": [
+      "REST API",
+      "Git",
+      "GitHub",
+      "Agile",
+      "Communication"
+    ],
+    "missing_required_skills": [
+      "Python",
+      "SQL",
+      "Django",
+      "Flask",
+      "FastAPI",
+      "SQLAlchemy",
+      "PostgreSQL",
+      "Redis",
+      "AWS",
+      "Docker",
+      "CI/CD",
+      "GitHub Actions",
+      "Linux",
+      "Pytest",
+      "Problem Solving",
+      "Stakeholder Management"
+    ],
+    "matched_preferred_skills": [],
+    "missing_preferred_skills": [
+      "Pydantic",
+      "Pandas",
+      "Kubernetes"
+    ],
+    "additional_skills": [
+      "JavaScript",
+      "TypeScript",
+      "HTML",
+      "CSS",
+      "React",
+      "Tailwind CSS",
+      "Redux",
+      "Unit Testing",
+      "Jest",
+      "Plotly",
+      "Figma",
+      "Webpack",
+      "Scrum",
+      "Collaboration",
+      "Attention to Detail"
+    ]
+  },
+  "generated_report_pdf": "jordan_lee_frontend_dev__vs__python_developer_report.pdf"
+}

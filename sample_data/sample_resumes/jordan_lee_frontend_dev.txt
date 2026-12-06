@@ -1,0 +1,38 @@
+[DEMONSTRATION DATA - FICTIONAL CANDIDATE]
+
+Jordan Lee
+jordan.lee.demo@example.com | (415) 890-3341 | Seattle, WA
+
+Summary
+Frontend Developer specializing in responsive React and TypeScript web applications, component libraries, and modern CSS design systems.
+
+Education
+B.S. in Human-Computer Interaction, University of Washington (2019 - 2023)
+
+Work Experience
+Frontend Developer | PixelCraft Studio | Jul 2023 - Present
+- Built modular SaaS dashboard views using React, TypeScript, HTML5, CSS3, and Tailwind CSS for 15,000+ monthly active users.
+- Integrated frontend state management with Redux and consumed backend REST API services.
+- Reduced initial bundle size by 28% by refactoring legacy components and optimizing Webpack builds.
+- Wrote 60+ component unit tests using Jest and partnered with UX designers in Figma within Agile Scrum sprints.
+
+Web Development Intern | BrightWave Digital | Jun 2022 - Sep 2022
+- Developed responsive marketing and analytics landing pages in JavaScript, HTML, and CSS.
+- Collaborated with backend developers via Git and GitHub workflows.
+
+Projects
+Interactive Sales Insights Dashboard
+- Built a responsive React and TypeScript analytics portal displaying Plotly charts from JSON API endpoints.
+- Added keyboard navigation and WCAG contrast improvements across all form controls.
+
+Design Token Component Kit
+- Created a reusable UI component library styled with Tailwind CSS and documented interactive states from Figma specs.
+
+Technical Skills
+JavaScript, TypeScript, React, HTML, CSS, Tailwind CSS, Redux, REST API, Jest, Webpack, Plotly, Git, GitHub, Figma, Agile, Scrum
+
+Soft Skills
+Attention to Detail, Communication, Collaboration
+
+Certifications
+Meta Front-End Developer Certificate (2023)

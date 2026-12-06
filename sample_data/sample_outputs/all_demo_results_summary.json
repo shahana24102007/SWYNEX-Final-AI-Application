@@ -1,0 +1,508 @@
+[
+  {
+    "demo_case": "Alex Rivera vs Python Developer (Strong Match)",
+    "is_demonstration_data": true,
+    "resume_file": "alex_rivera_python_dev.pdf",
+    "jd_file": "python_developer.txt",
+    "target_job_title": "Python Developer",
+    "ats_compatibility": {
+      "ats_score": 95.2,
+      "compatibility_level": "Strong ATS Readiness",
+      "present_sections": [
+        "Candidate Name",
+        "Email Address",
+        "Phone Number",
+        "Professional Summary",
+        "Education",
+        "Work Experience",
+        "Projects",
+        "Technical Skills",
+        "Soft Skills",
+        "Certifications"
+      ],
+      "missing_sections": [],
+      "keyword_coverage_pct": 68.0
+    },
+    "candidate_info": {
+      "name": "Alex Rivera",
+      "email": "alex.rivera.demo@example.com",
+      "phone": "+1 (555) 234-8910",
+      "education": [
+        "B.S. in Computer Science, University of Texas at Austin (2019 - 2023)"
+      ],
+      "experience_count": 12,
+      "projects_count": 7,
+      "certifications": [
+        "AWS Certified Cloud Practitioner (2024)"
+      ],
+      "technical_skills": [
+        "Python",
+        "SQL",
+        "Flask",
+        "FastAPI",
+        "REST API",
+        "SQLAlchemy",
+        "Pydantic",
+        "Pandas",
+        "PostgreSQL",
+        "SQLite",
+        "ETL",
+        "AWS",
+        "Docker",
+        "Microservices",
+        "Git",
+        "GitHub",
+        "Pytest",
+        "Agile"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Problem Solving",
+        "Teamwork"
+      ]
+    },
+    "semantic_match": {
+      "model_name": "all-MiniLM-L6-v2",
+      "similarity_score_pct": 80.1,
+      "raw_cosine_similarity": 0.8013,
+      "alignment_label": "Strong Semantic Alignment",
+      "section_similarities_pct": {
+        "Summary": 73.8,
+        "Skills": 71.6,
+        "Experience": 80.6,
+        "Projects": 56.6,
+        "Education": 31.6
+      }
+    },
+    "skill_gap": {
+      "coverage_percentage": 70.8,
+      "required_coverage_percentage": 71.4,
+      "preferred_coverage_percentage": 66.7,
+      "matched_required_skills": [
+        "Python",
+        "SQL",
+        "Flask",
+        "FastAPI",
+        "REST API",
+        "SQLAlchemy",
+        "PostgreSQL",
+        "AWS",
+        "Docker",
+        "Git",
+        "GitHub",
+        "Pytest",
+        "Agile",
+        "Communication",
+        "Problem Solving"
+      ],
+      "missing_required_skills": [
+        "Django",
+        "Redis",
+        "CI/CD",
+        "GitHub Actions",
+        "Linux",
+        "Stakeholder Management"
+      ],
+      "matched_preferred_skills": [
+        "Pydantic",
+        "Pandas"
+      ],
+      "missing_preferred_skills": [
+        "Kubernetes"
+      ],
+      "additional_skills": [
+        "SQLite",
+        "ETL",
+        "Microservices",
+        "Teamwork"
+      ]
+    },
+    "generated_report_pdf": "alex_rivera_python_dev__vs__python_developer_report.pdf"
+  },
+  {
+    "demo_case": "Priya Nair vs Machine Learning Engineer (Partial/Moderate Match)",
+    "is_demonstration_data": true,
+    "resume_file": "priya_nair_ml_engineer.pdf",
+    "jd_file": "machine_learning_engineer.txt",
+    "target_job_title": "Machine Learning Engineer",
+    "ats_compatibility": {
+      "ats_score": 94.3,
+      "compatibility_level": "Strong ATS Readiness",
+      "present_sections": [
+        "Candidate Name",
+        "Email Address",
+        "Phone Number",
+        "Professional Summary",
+        "Education",
+        "Work Experience",
+        "Projects",
+        "Technical Skills",
+        "Soft Skills",
+        "Certifications"
+      ],
+      "missing_sections": [],
+      "keyword_coverage_pct": 61.8
+    },
+    "candidate_info": {
+      "name": "Priya Nair",
+      "email": "priya.nair.demo@example.com",
+      "phone": "+91 98765 43210",
+      "education": [
+        "B.Tech in Artificial Intelligence & Data Science, Anna University (2020 - 2024)"
+      ],
+      "experience_count": 9,
+      "projects_count": 7,
+      "certifications": [
+        "DeepLearning.AI Machine Learning Specialization (2023)"
+      ],
+      "technical_skills": [
+        "Python",
+        "SQL",
+        "FastAPI",
+        "Streamlit",
+        "Machine Learning",
+        "Deep Learning",
+        "Natural Language Processing",
+        "Scikit-learn",
+        "PyTorch",
+        "Transformers",
+        "Sentence Transformers",
+        "Pandas",
+        "NumPy",
+        "XGBoost",
+        "TF-IDF",
+        "Feature Engineering",
+        "Model Evaluation",
+        "Data Analysis",
+        "PostgreSQL",
+        "Docker",
+        "Git",
+        "Plotly",
+        "PyMuPDF"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Teamwork",
+        "Analytical Thinking",
+        "Stakeholder Management"
+      ]
+    },
+    "semantic_match": {
+      "model_name": "all-MiniLM-L6-v2",
+      "similarity_score_pct": 66.6,
+      "raw_cosine_similarity": 0.6656,
+      "alignment_label": "Moderate Semantic Alignment",
+      "section_similarities_pct": {
+        "Summary": 66.7,
+        "Skills": 61.4,
+        "Experience": 47.4,
+        "Projects": 45.6,
+        "Education": 34.8
+      }
+    },
+    "skill_gap": {
+      "coverage_percentage": 60.6,
+      "required_coverage_percentage": 67.9,
+      "preferred_coverage_percentage": 20.0,
+      "matched_required_skills": [
+        "Python",
+        "SQL",
+        "FastAPI",
+        "Machine Learning",
+        "Deep Learning",
+        "Natural Language Processing",
+        "Scikit-learn",
+        "PyTorch",
+        "Transformers",
+        "Sentence Transformers",
+        "Pandas",
+        "NumPy",
+        "Feature Engineering",
+        "Model Evaluation",
+        "Data Analysis",
+        "Docker",
+        "Communication",
+        "Teamwork",
+        "Analytical Thinking"
+      ],
+      "missing_required_skills": [
+        "Flask",
+        "REST API",
+        "Hugging Face",
+        "Statistics",
+        "Vector Databases",
+        "FAISS",
+        "AWS",
+        "Google Cloud Platform",
+        "MLflow"
+      ],
+      "matched_preferred_skills": [
+        "Streamlit"
+      ],
+      "missing_preferred_skills": [
+        "LLMs",
+        "RAG",
+        "CI/CD",
+        "Pytest"
+      ],
+      "additional_skills": [
+        "XGBoost",
+        "TF-IDF",
+        "PostgreSQL",
+        "Git",
+        "Plotly",
+        "PyMuPDF",
+        "Stakeholder Management"
+      ]
+    },
+    "generated_report_pdf": "priya_nair_ml_engineer__vs__machine_learning_engineer_report.pdf"
+  },
+  {
+    "demo_case": "Jordan Lee vs Frontend Developer (Strong Match)",
+    "is_demonstration_data": true,
+    "resume_file": "jordan_lee_frontend_dev.pdf",
+    "jd_file": "frontend_developer.txt",
+    "target_job_title": "Frontend Developer",
+    "ats_compatibility": {
+      "ats_score": 95.6,
+      "compatibility_level": "Strong ATS Readiness",
+      "present_sections": [
+        "Candidate Name",
+        "Email Address",
+        "Phone Number",
+        "Professional Summary",
+        "Education",
+        "Work Experience",
+        "Projects",
+        "Technical Skills",
+        "Soft Skills",
+        "Certifications"
+      ],
+      "missing_sections": [],
+      "keyword_coverage_pct": 70.4
+    },
+    "candidate_info": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee.demo@example.com",
+      "phone": "(415) 890-3341",
+      "education": [
+        "B.S. in Human-Computer Interaction, University of Washington (2019 - 2023)"
+      ],
+      "experience_count": 10,
+      "projects_count": 6,
+      "certifications": [
+        "Meta Front-End Developer Certificate (2023)"
+      ],
+      "technical_skills": [
+        "JavaScript",
+        "TypeScript",
+        "HTML",
+        "CSS",
+        "React",
+        "Tailwind CSS",
+        "Redux",
+        "REST API",
+        "Git",
+        "GitHub",
+        "Unit Testing",
+        "Jest",
+        "Plotly",
+        "Figma",
+        "Webpack",
+        "Agile",
+        "Scrum"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Collaboration",
+        "Attention to Detail"
+      ]
+    },
+    "semantic_match": {
+      "model_name": "all-MiniLM-L6-v2",
+      "similarity_score_pct": 74.7,
+      "raw_cosine_similarity": 0.747,
+      "alignment_label": "Strong Semantic Alignment",
+      "section_similarities_pct": {
+        "Summary": 61.0,
+        "Skills": 65.3,
+        "Experience": 69.4,
+        "Projects": 48.8,
+        "Education": 30.5
+      }
+    },
+    "skill_gap": {
+      "coverage_percentage": 69.2,
+      "required_coverage_percentage": 73.9,
+      "preferred_coverage_percentage": 33.3,
+      "matched_required_skills": [
+        "JavaScript",
+        "TypeScript",
+        "HTML",
+        "CSS",
+        "React",
+        "Tailwind CSS",
+        "Redux",
+        "REST API",
+        "Git",
+        "Unit Testing",
+        "Jest",
+        "Figma",
+        "Webpack",
+        "Agile",
+        "Communication",
+        "Collaboration",
+        "Attention to Detail"
+      ],
+      "missing_required_skills": [
+        "Next.js",
+        "GraphQL",
+        "CI/CD",
+        "Cypress",
+        "Playwright",
+        "Vite"
+      ],
+      "matched_preferred_skills": [
+        "Plotly"
+      ],
+      "missing_preferred_skills": [
+        "Node.js",
+        "Data Visualization"
+      ],
+      "additional_skills": [
+        "GitHub",
+        "Scrum"
+      ]
+    },
+    "generated_report_pdf": "jordan_lee_frontend_dev__vs__frontend_developer_report.pdf"
+  },
+  {
+    "demo_case": "Jordan Lee vs Python Developer (Poor / Cross-Role Match)",
+    "is_demonstration_data": true,
+    "resume_file": "jordan_lee_frontend_dev.pdf",
+    "jd_file": "python_developer.txt",
+    "target_job_title": "Python Developer",
+    "ats_compatibility": {
+      "ats_score": 88.6,
+      "compatibility_level": "Strong ATS Readiness",
+      "present_sections": [
+        "Candidate Name",
+        "Email Address",
+        "Phone Number",
+        "Professional Summary",
+        "Education",
+        "Work Experience",
+        "Projects",
+        "Technical Skills",
+        "Soft Skills",
+        "Certifications"
+      ],
+      "missing_sections": [],
+      "keyword_coverage_pct": 24.0
+    },
+    "candidate_info": {
+      "name": "Jordan Lee",
+      "email": "jordan.lee.demo@example.com",
+      "phone": "(415) 890-3341",
+      "education": [
+        "B.S. in Human-Computer Interaction, University of Washington (2019 - 2023)"
+      ],
+      "experience_count": 10,
+      "projects_count": 6,
+      "certifications": [
+        "Meta Front-End Developer Certificate (2023)"
+      ],
+      "technical_skills": [
+        "JavaScript",
+        "TypeScript",
+        "HTML",
+        "CSS",
+        "React",
+        "Tailwind CSS",
+        "Redux",
+        "REST API",
+        "Git",
+        "GitHub",
+        "Unit Testing",
+        "Jest",
+        "Plotly",
+        "Figma",
+        "Webpack",
+        "Agile",
+        "Scrum"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Collaboration",
+        "Attention to Detail"
+      ]
+    },
+    "semantic_match": {
+      "model_name": "all-MiniLM-L6-v2",
+      "similarity_score_pct": 49.8,
+      "raw_cosine_similarity": 0.4976,
+      "alignment_label": "Partial Semantic Alignment",
+      "section_similarities_pct": {
+        "Summary": 41.0,
+        "Skills": 39.1,
+        "Experience": 47.4,
+        "Projects": 28.2,
+        "Education": 14.8
+      }
+    },
+    "skill_gap": {
+      "coverage_percentage": 20.8,
+      "required_coverage_percentage": 23.8,
+      "preferred_coverage_percentage": 0.0,
+      "matched_required_skills": [
+        "REST API",
+        "Git",
+        "GitHub",
+        "Agile",
+        "Communication"
+      ],
+      "missing_required_skills": [
+        "Python",
+        "SQL",
+        "Django",
+        "Flask",
+        "FastAPI",
+        "SQLAlchemy",
+        "PostgreSQL",
+        "Redis",
+        "AWS",
+        "Docker",
+        "CI/CD",
+        "GitHub Actions",
+        "Linux",
+        "Pytest",
+        "Problem Solving",
+        "Stakeholder Management"
+      ],
+      "matched_preferred_skills": [],
+      "missing_preferred_skills": [
+        "Pydantic",
+        "Pandas",
+        "Kubernetes"
+      ],
+      "additional_skills": [
+        "JavaScript",
+        "TypeScript",
+        "HTML",
+        "CSS",
+        "React",
+        "Tailwind CSS",
+        "Redux",
+        "Unit Testing",
+        "Jest",
+        "Plotly",
+        "Figma",
+        "Webpack",
+        "Scrum",
+        "Collaboration",
+        "Attention to Detail"
+      ]
+    },
+    "generated_report_pdf": "jordan_lee_frontend_dev__vs__python_developer_report.pdf"
+  }
+]

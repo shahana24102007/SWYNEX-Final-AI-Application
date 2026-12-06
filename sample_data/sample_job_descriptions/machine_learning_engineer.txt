@@ -1,0 +1,22 @@
+Machine Learning Engineer
+
+About the Role:
+We are looking for a Machine Learning Engineer to build, evaluate, and deploy NLP and predictive modeling systems that power intelligent document screening and search workflows.
+
+Responsibilities:
+- Design and train machine learning and NLP models using Python, Scikit-learn, PyTorch, and Hugging Face Transformers.
+- Perform feature engineering, exploratory data analysis, and rigorous model evaluation.
+- Build semantic search and embedding pipelines using Sentence Transformers and vector databases such as FAISS.
+- Package ML inference services with FastAPI and Docker for production deployment on AWS or Google Cloud Platform.
+- Track experiments and model performance with MLflow and collaborate with cross-functional teams.
+
+Required Skills & Qualifications:
+- Strong experience in Python, Machine Learning, Deep Learning, and Natural Language Processing.
+- Proficiency with Pandas, NumPy, Scikit-learn, PyTorch, and Transformers.
+- Experience building REST APIs with FastAPI or Flask and containerizing models with Docker.
+- Solid understanding of statistics, model evaluation metrics, and SQL.
+- Strong analytical thinking, communication, and teamwork skills.
+
+Preferred Qualifications:
+- Experience with LLMs, RAG architectures, or Streamlit prototyping.
+- Familiarity with CI/CD pipelines and Pytest for ML codebases.
