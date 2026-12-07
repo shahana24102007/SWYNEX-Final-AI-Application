@@ -253,12 +253,12 @@ All sample resumes (`Alex Rivera`, `Priya Nair`, `Jordan Lee`) are fictional dem
 
 ## Screenshots
 
-![alt text](image.png)
-![alt text](image-1.png)
-![alt text](image-2.png)
-![alt text](image-3.png)
-![alt text](image-4.png)
-![alt text](image-5.png)
+<img width="1600" height="772" alt="image" src="https://github.com/user-attachments/assets/000c7306-a98f-4710-a522-31ca5cb853f5" />
+<img width="1600" height="770" alt="image" src="https://github.com/user-attachments/assets/34463908-1d47-49db-8831-5b53cf68740c" />
+<img width="1600" height="777" alt="image" src="https://github.com/user-attachments/assets/8519bc3a-0601-42a2-9186-5cb9052ae38f" />
+<img width="1600" height="775" alt="image" src="https://github.com/user-attachments/assets/0f2652d0-67a1-4ab5-987e-81293b476f0d" />
+<img width="1476" height="906" alt="image" src="https://github.com/user-attachments/assets/90876549-96a3-40c3-a386-01aba51b7ab9" />
+<img width="1475" height="897" alt="image" src="https://github.com/user-attachments/assets/a71931c6-7876-4f08-b1ba-0c61adfdea88" />
 
 ---
 
