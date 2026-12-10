@@ -22,6 +22,7 @@ An enterprise-style, locally executed AI Resume Evaluation and Job Matching Plat
 - [How to Run Tests](#how-to-run-tests)
 - [Sample Inputs and Actual Outputs](#sample-inputs-and-actual-outputs)
 - [Screenshots](#screenshots)
+- [Ethical Considerations & Responsible AI](#ethical-considerations--responsible-ai)
 - [Limitations](#limitations)
 - [Future Enhancements](#future-enhancements)
 
