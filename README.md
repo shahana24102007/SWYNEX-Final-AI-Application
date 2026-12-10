@@ -270,6 +270,45 @@ All sample resumes (`Alex Rivera`, `Priya Nair`, `Jordan Lee`) are fictional dem
 
 ---
 
+## Ethical Considerations & Responsible AI
+
+ResumeIQ is designed as a resume evaluation and job-matching assistance tool. It supports candidates by providing transparent feedback on resume structure, ATS compatibility, skill coverage, and semantic alignment with job descriptions. It is not intended to replace human judgment or make autonomous recruitment decisions.
+
+### 1. Candidate Privacy & Data Protection
+- Resume documents may contain personally identifiable information, including names, email addresses, phone numbers, education, and employment history.
+- ResumeIQ is designed for local execution, avoiding the need for paid external AI APIs or cloud-based resume analysis.
+- Users should only upload resumes they own or have explicit permission to process.
+- Real candidate resumes and generated reports containing personal information should not be committed to public GitHub repositories.
+- Users are responsible for protecting locally stored resumes, exported reports, and other sensitive files.
+
+### 2. Fairness & Algorithmic Bias
+- Semantic similarity models may produce biased or inconsistent results due to differences in language, terminology, writing styles, and domain representation.
+- Candidates using non-standard resume formats, unconventional section headings, or alternative descriptions of their skills may receive lower scores.
+- The evaluation dataset contains only 33 synthetic resume–job description pairs and is not representative of the entire job market or workforce.
+- ResumeIQ does not assess a candidate's personal worth, potential, or overall professional ability.
+
+### 3. Transparency & Explainability
+- ATS Compatibility and Semantic Job Match are calculated and displayed as separate evaluation indicators.
+- The ATS evaluation uses documented rule-based criteria, while semantic matching uses the `all-MiniLM-L6-v2` embedding model.
+- Scores are estimates based on the implemented evaluation methodology, not official commercial ATS scores or hiring probabilities.
+- Recommendations are intended to highlight potential improvements and should be reviewed against the candidate's actual qualifications.
+
+### 4. Human Oversight & Responsible Use
+- ResumeIQ must be used as a decision-support tool rather than an automated recruitment or candidate rejection system.
+- Recruiters and users should independently verify extracted information, skill matches, and generated recommendations.
+- Final hiring decisions should involve qualified human reviewers and consider relevant experience, demonstrated abilities, and individual circumstances.
+- Candidates should never add fabricated skills, certifications, employment history, or achievements merely to improve an automated score.
+
+### 5. Model Limitations & Accountability
+- The semantic matching model may produce false positives and false negatives, as demonstrated by the documented failure cases.
+- Evaluation results from a small synthetic dataset should not be interpreted as proof of real-world recruitment accuracy or fairness.
+- Model outputs should be interpreted with caution, and users should not rely exclusively on automated scores when evaluating candidates.
+- Further evaluation using larger, diverse, representative datasets and fairness testing is necessary before considering high-stakes recruitment applications.
+
+**Responsible AI Statement:** ResumeIQ aims to promote transparent, evidence-based, and responsible resume evaluation. Its outputs are intended to assist human decision-making, not replace it.
+
+---
+
 ## Future Enhancements
 - Two-stage retrieval + cross-encoder reranking to distinguish hands-on engineering bullets from keyword lists or adjacent non-coding roles.
 - Section-weighted embeddings (prioritizing Experience and Projects over Interests/Coursework).
