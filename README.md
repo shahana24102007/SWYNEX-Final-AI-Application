@@ -1,6 +1,6 @@
 # ResumeIQ — AI-Powered ATS-Friendly Resume Evaluation & Job Matching System
 
-**SWYNEX Internship – Task 2 & Task 3 Project**
+**SWYNEX Internship – Task 2,3 & 4 Project**
 
 An enterprise-style, locally executed AI Resume Evaluation and Job Matching Platform built with Python, Streamlit, PyMuPDF, Sentence Transformers (`all-MiniLM-L6-v2`), Scikit-learn, Plotly, and ReportLab. It provides three **strictly separate** evaluation pillars — **ATS Compatibility Analysis**, **Intelligent Job Matching**, and **Benchmark Model Evaluation & Failure Analysis** — without requiring paid APIs or secret API keys.
 
